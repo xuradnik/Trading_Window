@@ -4,23 +4,15 @@ Android aplikácia na sledovanie kryptomenových trhov. Umožňuje prezerať ži
 
 ## Screenshots
 
-<p align="center">
-  <img src="dokumentacia/pdf_images/1.png" width="23%" />
-  <img src="dokumentacia/pdf_images/2.png" width="23%" />
-  <img src="dokumentacia/pdf_images/3.png" width="23%" />
-  <img src="dokumentacia/pdf_images/4.png" width="23%" />
-</p>
-
-<p align="center">
-  <img src="dokumentacia/pdf_images/5.png" width="23%" />
-  <img src="dokumentacia/pdf_images/6.png" width="23%" />
-  <img src="dokumentacia/pdf_images/7.png" width="23%" />
-  <img src="dokumentacia/pdf_images/8.png" width="23%" />
-</p>
-
-<p align="center">
-  <img src="dokumentacia/pdf_images/9.png" width="23%" />
-</p>
+![](dokumentacia/pdf_images/1.png)
+![](dokumentacia/pdf_images/2.png)
+![](dokumentacia/pdf_images/3.png)
+![](dokumentacia/pdf_images/4.png)
+![](dokumentacia/pdf_images/5.png)
+![](dokumentacia/pdf_images/6.png)
+![](dokumentacia/pdf_images/7.png)
+![](dokumentacia/pdf_images/8.png)
+![](dokumentacia/pdf_images/9.png)
 
 ## Požiadavky
 
